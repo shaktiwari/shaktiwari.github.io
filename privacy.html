@@ -5,10 +5,11 @@
 <h2>1. Information the application accesses</h2>
 <p>With the account owner's explicit consent through Google's sign-in screen, the application requests one permission: read-only access to Gmail (<code>https://www.googleapis.com/auth/gmail.readonly</code>). It uses this permission to read messages in the dedicated job-search mailbox. It does not request access to contacts, calendars, files or any other Google service, and it cannot send, change or delete email.</p>
 <h2>2. How the information is used</h2>
-<p>The application uses Gmail data only to provide its single feature: identifying and organising replies to the account owner's job applications (for example acknowledgements, interview invitations and rejections) and showing them to the account owner and operator. Classification is done by rules running on the local computer.</p>
+<p>The application uses Gmail data only for the account owner's own job search: (a) identifying and organising replies to the account owner's job applications (for example acknowledgements, interview invitations and rejections) and showing them to the account owner and operator; and (b) reading job-alert emails that the account owner subscribed to (for example from LinkedIn, Naukri, Indeed or Foundit) to extract the advertised vacancies so they can be screened for the account owner. Classification is done by rules running on the local computer.</p>
 <h2>3. What is stored, and where</h2>
 <ul>
 <li>Data is stored only on the operator's own computer. There is no server, cloud database or website that receives it.</li>
+<li>From job-alert emails only, the application extracts and stores the advertised vacancy details: job title, employer name, location, salary, working arrangement, working days and the job or application link, together with the alert's sender and date. These are public job-advertisement details, not personal data of other people.</li>
 <li>Full message bodies are not stored. The application keeps limited message details (such as sender, subject, date and message identifier), a one-way fingerprint (hash) of the message, and its own classification of the message.</li>
 <li>The Google authorization token is stored on that computer, encrypted with Windows Data Protection (DPAPI), and is never published or shared.</li>
 </ul>
@@ -24,4 +25,4 @@
 <p>The application is not directed to children and is not used by anyone under 18.</p>
 <h2>9. Changes and contact</h2>
 <p>If this policy changes, the updated version will be published on this page with a new effective date. Questions about this policy can be sent to the support email address shown on the application's Google sign-in screen.</p>
-</main><footer>Job Search Mail Reader is a private, non-commercial tool. Last updated 17 December 2026.</footer></body></html>
+</main><footer>Job Search Mail Reader is a private, non-commercial tool. Last updated 18 December 2026.</footer></body></html>
